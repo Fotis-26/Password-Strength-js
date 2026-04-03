@@ -1,1 +1,1 @@
-# Password-Strenght-js
+# Password-Strength-js
